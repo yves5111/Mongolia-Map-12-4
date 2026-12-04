@@ -1,0 +1,25 @@
+{
+  "title": "蒙古国人口与自提点单量地图",
+  "populationSource": "蒙古人口 2.0.xlsx（用户提供）",
+  "pickupSource": "蒙古自提点数据12.4.xlsx（用户提供）",
+  "population": {
+    "bagKhorooRecords": 1851,
+    "total": 3420988,
+    "parentSoumDistricts": 339
+  },
+  "pickups": {
+    "records": 509,
+    "exactCoordinates": 504,
+    "addressInferred": 5,
+    "kimigo": 332,
+    "tonda": 177,
+    "totalOrders": 21234,
+    "positiveOrderPoints": 498,
+    "maxOrders": 500
+  },
+  "methods": {
+    "exactCoordinates": "Workbook latitude/longitude; displayed as blue diamonds.",
+    "addressInferred": "Rows with no coordinates are inferred only from latest-sheet regional peers; displayed as orange squares.",
+    "orderHeat": "Orders are logarithmically scaled and shown independently in violet-to-pink."
+  }
+}
